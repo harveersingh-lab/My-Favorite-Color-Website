@@ -1,0 +1,21 @@
+/*Set page background & font*/
+body {
+    background-color: grey;
+    color: skyblue;
+    font-family: 'Courier New', Courier, monospace;
+
+}
+
+/* change heading font */
+h1 {
+    color: skyblue;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
